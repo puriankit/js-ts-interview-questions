@@ -1,0 +1,10 @@
+// 🟡 Difficulty: Medium
+// Topic: Spread operator with objects
+
+const obj1 = { a: 1, b: 2 };
+const obj2 = { b: 3, c: 4 };
+const merged = { ...obj1, ...obj2 };
+
+console.log(merged);
+
+// Question: What will be logged to the console?
